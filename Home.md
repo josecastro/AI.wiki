@@ -1,0 +1,1 @@
+This is a Library developed in the Artificial Intelligence course of the Costa Rica Institute of Technology for educational purposes.
